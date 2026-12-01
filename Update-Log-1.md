@@ -1,9 +1,3 @@
-# 🌴 Will i am proxy: Update Log
-
-Every update to Will i am proxy, from the very first version to now.
-
----
-
 ## Update Log 1: The First Version
 *v1.0*
 
