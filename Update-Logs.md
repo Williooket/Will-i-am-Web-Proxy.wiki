@@ -1,0 +1,155 @@
+## Update Log 1: The First Version
+*v1.0*
+
+The beginning of Will i am proxy.
+
+- A fast web proxy server built with Fastify
+- Ultraviolet as the proxy engine, with Wisp handling connections
+- A simple home page with a search bar that accepts web addresses or searches
+- Quick links to popular sites
+- Back, forward, reload and fullscreen buttons
+- Brotli/gzip compression and long-term caching to keep pages fast
+- Light and dark mode that follows your device
+
+---
+
+## Update Log 2: Settings
+*v1.1*
+
+- **New:** a Settings menu
+- **New:** choose your search engine: DuckDuckGo or Brave
+- **New:** pick your own theme colour
+- **New:** change the name the browser tab shows
+- **New:** about:blank mode
+- **Fixed:** the Go button did nothing. The page was waiting forever for the background helper (the service worker) to start. It now shows "Connecting…" and a clear error if something goes wrong.
+
+---
+
+## Update Log 3: First Redesign
+*v1.2*
+
+- **New:** a complete redesign with glass panels, a glowing animated background and smooth animations
+- **New:** the first Will i am proxy logo (the globe and shield)
+- **New:** a connection status pill on the home page
+- **New:** a loading bar while pages load
+- **New:** light and dark mode switch in Settings
+- **New:** keyboard shortcut: press `/` to jump to the search bar
+
+---
+
+## Update Log 4: Connection Fixes
+*v1.3*
+
+- **Changed:** moved from the old, discontinued wisp-server-node to the newer wisp-js, which fixed the server crashing on start
+- **New:** libcurl connection added alongside Epoxy
+- **Fixed:** "headers is not iterable" errors on every site, caused by mismatched package versions
+- **Fixed:** missing server files after uploading through GitHub's website
+
+---
+
+## Update Log 5: Tabs and Tools
+*v1.4*
+
+- **New:** multiple tabs. `Alt + T` for a new tab, `Alt + W` to close one, `Alt + 1–9` to switch
+- **New:** switch between libcurl and Epoxy connections, from Settings or the badge in the top bar
+- **New:** shortcuts. Click the star to save any page, and add or remove shortcuts on the home page
+- **New:** history, with "Recently visited" on the home page and address bar suggestions
+- **New:** "Try again" button when a page fails to load
+- **New:** Clear history and Reset everything options
+- **Fixed:** removed a security header that stopped some pages from loading inside the proxy
+- **New:** one-file update script to install updates easily
+
+---
+
+## Update Log 6: The Secret
+*v1.5*
+
+- **New:** click the logo on the home page to reveal a secret picture 👀
+- **New:** a "Back to menu" button, plus `Esc` or clicking outside to close it
+
+---
+
+## Update Log 7: Dashboard 2.0 and Public Chat
+*v1.6*
+
+- **New:** redesigned dashboard with a side bar, a big clock and greeting, and a spinning ring around the logo
+- **New:** search engine switch built into the search bar
+- **New:** Public chat 💬
+  - Talk with everyone using the proxy, live
+  - Send pictures, screenshots, or photos from your camera
+  - Paste images with `Ctrl + V` or drag them in
+  - Pictures from others stay blurred until you tap them
+  - Unread message badge and "people online" counter
+  - Pick your own chat name
+  - Spam protection
+  - Moderator tools: delete messages, ban people and clear the chat with a private moderator key
+- **New:** backup mode so chat keeps working on networks that block live connections
+- **New:** keyboard shortcut: `Alt + C` opens the chat
+- **Fixed:** people on the same Wi-Fi were blocking each other's messages through the spam limit
+- **Fixed:** the bookmark star lost its icon
+
+---
+
+## Update Log 8: Scramjet 2 🚀
+*v2.0*
+
+The biggest update yet.
+
+- **New:** Scramjet 2, the newest proxy engine. YouTube, games and modern sites now work.
+- **New:** Ultraviolet kept as a backup engine. If Scramjet can't start, the proxy switches automatically.
+- **New:** sign-in pop-ups and "open in new tab" links now stay inside the proxy, and logins are kept
+- **New:** Games section 🎮
+  - 25 games opening from their official sites, including Super Liquid Soccer
+  - Search, categories, and "Add a game" for your own favourites
+- **New:** Verity AI ✨
+  - Chat with Claude, ChatGPT or Gemini from one page
+  - Black page with big yellow rain
+  - Answers type out live, with a Stop button and Copy button
+  - Usage limits so nobody can overuse it
+- **New:** a brand-new dashboard with widgets for Verity AI, featured games and live chat
+- **New:** a full Settings page, with backup and restore of your settings
+- **New:** open tabs are remembered if you reload
+- **New:** shortcuts: `Alt + H` home, `Alt + G` games, `Alt + A` Verity AI
+- **Fixed:** chat showed "Just you online" and messages didn't reach others. Chat now uses a stronger live connection, with a check every few seconds as backup.
+
+---
+
+## Update Log 9: Palm Tree 🌴
+*v2.1*
+
+- **New:** the palm tree and sunset logo
+- **New:** a simpler, cleaner design based on the logo: white, navy and orange
+- **New:** everything is bigger and easier to read
+- **New:** hide or show the sidebar with one button, or `Alt + S`
+- **New:** Google and Bing search added, alongside DuckDuckGo and Brave
+- **Changed:** the logo sits on a white badge in dark mode so it stays visible
+- **Changed:** transparent logo background in light mode
+
+---
+
+## Update Log 10: Clean Release
+*v2.2*
+
+- **Changed:** rewritten README with a simple step-by-step guide for running it on your own computer or a server
+- **New:** "Use it responsibly" section in the README
+- **New:** Blank tab mode in Settings, which opens the proxy in an about:blank tab
+- **Removed:** tab disguise and panic key
+- **Removed:** link to an unlicensed games pack (all official games stay)
+- **Fixed:** installs now work on every setup thanks to `--legacy-peer-deps`
+- **Fixed:** a missing-files problem caused by GitHub's upload page skipping folders
+
+---
+
+## Update Log 11: Verity Always On
+*v2.3*
+
+- **New:** Auto mode for Verity AI, which uses whichever AI is set up and working
+- **New:** if one AI fails, Verity switches to another one by itself
+- **New:** busy models are retried, then Verity moves to lighter backup models from the same AI
+- **New:** each answer shows which AI replied
+- **New:** API keys can be stored as Codespaces secrets, so they never need re-entering
+- **Changed:** clear, friendly message when every AI is busy
+
+---
+
+*Will i am proxy is built with Scramjet, Ultraviolet, Wisp and Fastify · AGPL-3.0*
