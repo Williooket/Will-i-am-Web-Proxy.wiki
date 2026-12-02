@@ -152,4 +152,36 @@ The biggest update yet.
 
 ---
 
+## Update Log 12: Dark Mode, Names and Quick Exit 🌙
+*v2.4*
+
+- **New:** a darker dashboard, now the default
+  - Almost-black background with a soft orange sunset glow
+  - The logo glows and the title has a white shine
+  - The search bar, shortcuts and cards are darker and lift slightly when you hover over them
+  - Light mode is still one click away in Settings
+- **New:** big live clock on the home page
+  - Ticks every second, with the seconds in orange
+  - Shows the greeting and the date underneath
+  - Pick 24-hour or 12-hour in Settings
+- **New:** give the proxy your own name in Settings
+  - Shows in the sidebar, on the home page and on the browser tab
+  - Blank tab mode shows your name and the palm tree logo instead of "about:blank"
+  - "Use the original name" sets it back
+- **New:** quick exit key
+  - Press **`** (the key above Tab) anywhere, even inside a website or game, to leave the proxy straight away
+  - Choose your own key and where it takes you in Settings, or turn it off
+  - Pressing Back doesn't bring the proxy back up
+- **New:** the P button
+  - A small orange P appears at the bottom of the home page when you scroll down
+  - Opens Pokémon games as one big full-screen page
+  - Links open on the same page, and only "Back to menu" at the top takes you back
+- **Fixed:** the proxy lagging or freezing after closing and opening a Chromebook
+  - The proxy checks itself when the Chromebook wakes up and reconnects by itself
+  - Chat drops dead connections and reconnects straight away
+  - The proxy does less work in the background, so the Chromebook doesn't slow down
+- **Fixed:** every site showing "Page not found" after the first version of this update
+
+---
+
 *Will i am proxy is built with Scramjet, Ultraviolet, Wisp and Fastify · AGPL-3.0*
