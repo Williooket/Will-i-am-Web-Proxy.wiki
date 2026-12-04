@@ -184,4 +184,26 @@ The biggest update yet.
 
 ---
 
+## Update Log 13: Faster, Bigger and Simpler ⚡
+*v2.5*
+
+- **Fixed:** big lag that could slow down the whole Chromebook
+  - After a pause, the proxy kept starting new copies of its connection engine, making lag worse each time. Now it only does a tiny check.
+  - Turned off Scramjet's debug extras, which did extra work on every website script
+  - The server sends Scramjet's files much faster, and browsers keep them for a day instead of downloading them every time
+  - The Verity AI rain uses half as much power and looks almost the same
+- **New:** sleeping tabs
+  - Tabs left in the background for 5 minutes go to sleep to save memory, and their name fades
+  - Click a sleeping tab to wake it up again
+  - At most 3 background tabs stay awake at once
+- **New:** bigger UI, with larger text, buttons and sidebar
+- **New:** the N button next to the P, which opens Neal.fun as one full-screen page
+- **Changed:** the P button now opens Classic Game Zone's Pokémon games
+- **Changed:** the Games button in the sidebar now opens DuckMath as one full-screen page. Only "Back to menu" takes you back.
+- **Changed:** the terminal stays quiet and only shows warnings and errors, instead of a line for every connection
+- **Removed:** public chat
+- **Removed:** Ultraviolet. Will i am proxy now runs on Scramjet only, and the libcurl/Epoxy connection switch stays in Settings.
+
+---
+
 *Will i am proxy is built with Scramjet, Ultraviolet, Wisp and Fastify · AGPL-3.0*
