@@ -206,4 +206,24 @@ The biggest update yet.
 
 ---
 
+## Update Log 14: Stay Inside 🛡️
+*v2.6*
+
+- **New:** ads, pop-ups and redirects can't take you out of the proxy anymore
+  - Websites run in a sandbox: they can do everything they normally do, except open pop-ups or take over your tab
+  - Clicking a link that opens a new tab opens it as a tab inside the proxy
+  - If a site or ad tries to send your whole tab somewhere else, it opens in a proxy tab instead, with a "Kept you inside the proxy" message
+  - Pop-ups that fire without a click (almost always ads) are blocked
+  - If a pop-up ever appears outside the proxy, it closes itself straight away
+  - Inside the P, N and Games pages, redirects load in that same page
+- **New:** adult sites are blocked
+  - Blocked on the server, so no ad, pop-up or redirect can get around it
+  - Shows a clear "This site is blocked" page instead of a broken one
+  - Add more sites under `blockedHosts` in `config.json`
+- **New:** SafeSearch is always on for Google, Bing, DuckDuckGo and Brave
+- **Tip:** if lots of sites suddenly show "error code 60", switch to Epoxy in Settings → Connection, or run `npm update --legacy-peer-deps` to refresh libcurl
+- **Note:** sign-ins that use a pop-up window (like some "Sign in with Google" buttons) won't open. Use the site's normal sign-in page instead.
+
+---
+
 *Will i am proxy is built with Scramjet, Ultraviolet, Wisp and Fastify · AGPL-3.0*
